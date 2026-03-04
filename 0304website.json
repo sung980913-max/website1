@@ -1,0 +1,23 @@
+[
+  {
+    "badge": "신상<br>RELEASE", 
+    "title": "Wide multi-color denim jeans - for Man",
+    "originalPrice": 52000,
+    "price": 43000,
+    "url": "청바지.png" 
+  },
+  {
+    "badge": null,
+    "title": "Alie Twist Knitwear Long Sleeve (Green) - for Women",
+    "originalPrice": 34000,
+    "price": 23000,
+    "url": "옷1.png"
+  },
+  {
+    "badge": null,
+    "title": "Signal heart knitwear White (Free) - for Women",
+    "originalPrice": 28000,
+    "price": 21000,
+    "url": "옷2.png"
+  }
+]
